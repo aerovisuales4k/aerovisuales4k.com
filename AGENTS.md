@@ -36,6 +36,7 @@ Sistema de captación de leads de producción aérea profesional en Lima, Perú.
 ├── index.html              # CORE: landing + cotizador
 ├── dashboard.html          # Admin (auth requerida, bloqueada en robots.txt)
 ├── 404.html
+├── corporativo/index.html  # Paquetes de foto y video para eventos corporativos (cotizador propio, WhatsApp Business)
 ├── robots.txt · sitemap.xml
 ├── fonts/                  # DM Serif Display, Manrope, DM Mono
 ├── img/                    # WebP preferido, sin JPG >200KB
