@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fotografía y video para eventos corporativos en Lima | Aerovisuales 4K</title>
+  <meta name="description" content="Paquetes de fotografía y video para eventos de empresa en Lima: desde S/ 450 la hora. 80 fotos editadas por hora, highlight de video y dron opcional. Cotiza y reserva por WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.aerovisuales4k.com/corporativo/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:title" content="Fotografía y video para eventos corporativos en Lima | Aerovisuales 4K">
+  <meta property="og:description" content="Paquetes desde S/ 450: fotos editadas, highlight de video y dron opcional. Reserva por WhatsApp.">
+  <meta property="og:image" content="https://www.aerovisuales4k.com/og-image.jpg">
+  <meta property="og:url" content="https://www.aerovisuales4k.com/corporativo/">
+  <meta property="og:type" content="website">
+
+  <style>
+    /* Fuentes self-hosted (mismas que index.html, rutas absolutas porque esta página vive en /corporativo/) */
+    @font-face{font-family:'DM Serif Display';font-style:normal;font-weight:400;font-display:optional;src:local('DM Serif Display'),url('/dm-serif-display-v17-latin-regular.woff2') format('woff2')}
+    @font-face{font-family:'Manrope';font-style:normal;font-weight:300;font-display:optional;src:local('Manrope'),url('/manrope-v20-latin-300.woff2') format('woff2')}
+    @font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:optional;src:local('Manrope Medium'),url('/manrope-v20-latin-500.woff2') format('woff2')}
+    @font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:optional;src:local('Manrope SemiBold'),url('/manrope-v20-latin-600.woff2') format('woff2')}
+    @font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:optional;src:local('Manrope Bold'),url('/manrope-v20-latin-700.woff2') format('woff2')}
+    @font-face{font-family:'DM Mono';font-style:normal;font-weight:400;font-display:optional;src:local('DM Mono'),url('/dm-mono-v16-latin-regular.woff2') format('woff2')}
+
+    :root {
+      --carbon: #1A1A18;
+      --carbon-light: #242420;
+      --sand: #E1E1DC;
+      --mid: #6B6B67;
+      --warm: #F0EDE6;
+      --light: #F7F6F2;
+      --blue: #2D5FA0;
+      --border: #D5D5D0;
+      --green: #3B6D11;
+      --fd: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+      --fb: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --fm: 'DM Mono', ui-monospace, 'Courier New', monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: var(--fb); color: var(--carbon); background: var(--light); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+
+    .top { background: var(--carbon); color: var(--sand); }
+    .top-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; max-width: 1100px; margin: 0 auto; }
+    .brand { font-family: var(--fm); font-size: 13px; letter-spacing: 0.08em; text-decoration: none; color: var(--sand); }
+    .top-back { font-size: 14px; color: var(--sand); opacity: 0.8; text-decoration: none; }
+    .top-back:hover { opacity: 1; }
+
+    .hero { background: var(--carbon); color: var(--sand); padding: 3rem 0 4rem; }
+    .label { font-family: var(--fm); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mid); margin-bottom: 0.75rem; }
+    .hero .label { color: #9FE1CB; }
+    h1, h2 { font-family: var(--fd); font-weight: 400; line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 6vw, 3.25rem); max-width: 18ch; }
+    .hero p.lead { margin-top: 1.25rem; max-width: 56ch; font-weight: 300; font-size: 1.1rem; opacity: 0.9; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0.7rem 1.5rem; border-radius: 999px; background: var(--blue); color: #fff; font-weight: 600; text-decoration: none; border: 0; cursor: pointer; font-family: var(--fb); font-size: 15px; }
+    .btn:hover { filter: brightness(1.08); }
+    .btn-ghost { background: transparent; border: 1px solid var(--sand); color: var(--sand); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+
+    section { padding: 3.5rem 0; }
+    h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); }
+    .desc { margin-top: 0.75rem; color: var(--mid); max-width: 60ch; }
+
+    .pkg-grid { display: grid; gap: 1rem; margin-top: 2rem; grid-template-columns: 1fr; }
+    .pkg { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; display: flex; flex-direction: column; }
+    .pkg.featured { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue); }
+    .pkg-tag { font-family: var(--fm); font-size: 11px; letter-spacing: 0.08em; color: var(--mid); text-transform: uppercase; }
+    .pkg-name { font-family: var(--fd); font-size: 1.6rem; margin-top: 0.35rem; }
+    .pkg-price { font-size: 2rem; font-weight: 700; margin-top: 0.5rem; }
+    .pkg-price small { font-size: 0.8rem; font-weight: 500; color: var(--mid); margin-left: 0.35rem; }
+    .pkg ul { list-style: none; margin: 1rem 0 1.25rem; display: grid; gap: 0.4rem; font-size: 15px; }
+    .pkg li::before { content: "✓"; color: var(--green); font-weight: 700; margin-right: 0.5rem; }
+    .pkg .btn { margin-top: auto; }
+
+    .alt { background: var(--warm); }
+    .cols { display: grid; gap: 1rem; margin-top: 2rem; grid-template-columns: 1fr; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.5rem; }
+    .card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .rows { list-style: none; display: grid; gap: 0.5rem; font-size: 15px; }
+    .rows li { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 1px dashed var(--border); padding-bottom: 0.4rem; }
+    .rows li span:first-child { flex: 1; }
+    .rows li span:last-child { font-weight: 600; text-align: right; max-width: 45%; }
+    .note { margin-top: 0.9rem; font-size: 14px; color: var(--mid); }
+
+    .calc { background: var(--carbon); color: var(--sand); }
+    .calc .label { color: #9FE1CB; }
+    .calc .desc { color: var(--sand); opacity: 0.75; }
+    .calc-grid { display: grid; gap: 1.5rem; margin-top: 2rem; grid-template-columns: 1fr; }
+    .field { display: grid; gap: 0.35rem; margin-bottom: 1rem; }
+    .field label { font-family: var(--fm); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.8; }
+    select { font: inherit; font-size: 16px; padding: 0.7rem 0.85rem; border-radius: 10px; border: 1px solid #55554f; background: var(--carbon-light); color: var(--sand); width: 100%; }
+    .field label.check { font-family: var(--fb); text-transform: none; letter-spacing: 0; font-size: 15px; opacity: 1; }
+    .check { display: flex; align-items: center; gap: 0.6rem; font-size: 15px; cursor: pointer; }
+    .check input { width: 20px; height: 20px; accent-color: var(--blue); }
+    .quote { background: var(--carbon-light); border: 1px solid #3a3a35; border-radius: 14px; padding: 1.25rem 1.5rem; }
+    .quote ul { list-style: none; display: grid; gap: 0.4rem; font-size: 15px; margin-bottom: 1rem; }
+    .quote li { display: flex; justify-content: space-between; gap: 1rem; }
+    .quote .total { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #55554f; padding-top: 0.9rem; font-size: 1.2rem; font-weight: 700; }
+    .quote .anticipo { display: flex; justify-content: space-between; font-size: 15px; margin-top: 0.4rem; color: #9FE1CB; }
+    .quote .btn { margin-top: 1.1rem; width: 100%; }
+    .fine { margin-top: 0.9rem; font-size: 13px; opacity: 0.7; }
+
+    .terms { display: grid; gap: 0.6rem; margin-top: 1.5rem; max-width: 70ch; font-size: 15px; }
+    .terms li { list-style: none; padding-left: 1.4rem; position: relative; }
+    .terms li::before { content: "·"; position: absolute; left: 0.4rem; font-weight: 700; }
+
+    footer { background: var(--carbon); color: var(--sand); padding: 2rem 0; font-size: 14px; }
+    footer a { opacity: 0.8; }
+
+    @media (min-width: 760px) {
+      .pkg-grid { grid-template-columns: repeat(3, 1fr); }
+      .cols { grid-template-columns: repeat(2, 1fr); }
+      .calc-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="/">AEROVISUALES 4K</a>
+      <a class="top-back" href="/">Volver al sitio</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="label">Eventos corporativos · Lima</p>
+        <h1>Fotos y video de tu evento de empresa, listos para publicar</h1>
+        <p class="lead">Lanzamientos, conferencias, capacitaciones y celebraciones. Cobertura por horas, 80 fotos editadas por hora y video highlight. Dron opcional.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#cotizador">Arma tu cotización</a>
+          <a class="btn btn-ghost" href="#paquetes-corporativos">Ver paquetes</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="paquetes-corporativos">
+      <div class="wrap">
+        <p class="label">Paquetes de fotografía</p>
+        <h2>Elige las horas que necesitas</h2>
+        <p class="desc">Un fotógrafo durante las horas contratadas. Entrega en galería digital, en JPG de alta resolución, en 7 días hábiles desde el evento.</p>
+        <div class="pkg-grid">
+          <div class="pkg">
+            <p class="pkg-tag">1 hora</p>
+            <p class="pkg-name">Esencial</p>
+            <p class="pkg-price">S/ 450<small>sin IGV</small></p>
+            <ul>
+              <li>1 hora de cobertura</li>
+              <li>80 fotos editadas</li>
+              <li>Ajuste de color, luz y encuadre</li>
+            </ul>
+            <a class="btn" href="#cotizador" data-pick="1">Cotizar este paquete</a>
+          </div>
+          <div class="pkg featured">
+            <p class="pkg-tag">Más elegido</p>
+            <p class="pkg-name">2 horas</p>
+            <p class="pkg-price">S/ 800<small>sin IGV</small></p>
+            <ul>
+              <li>2 horas de cobertura</li>
+              <li>160 fotos editadas</li>
+              <li>Ideal para conferencias y presentaciones</li>
+            </ul>
+            <a class="btn" href="#cotizador" data-pick="2">Cotizar este paquete</a>
+          </div>
+          <div class="pkg">
+            <p class="pkg-tag">Hasta 4 horas</p>
+            <p class="pkg-name">Media jornada</p>
+            <p class="pkg-price">S/ 1,500<small>sin IGV</small></p>
+            <ul>
+              <li>Hasta 4 horas de cobertura</li>
+              <li>320 fotos editadas</li>
+              <li>Ideal para eventos con varios momentos</li>
+            </ul>
+            <a class="btn" href="#cotizador" data-pick="4">Cotizar este paquete</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <p class="label">Suma a tu paquete</p>
+        <h2>Video, dron y extras</h2>
+        <div class="cols">
+          <div class="card">
+            <h3>Video del evento</h3>
+            <ul class="rows">
+              <li><span>Highlight de 2 a 3 min (hasta 2 h de grabación)</span><span>S/ 450</span></li>
+              <li><span>Hora extra de video (hasta 4 h en total)</span><span>S/ 300</span></li>
+              <li><span>Combo foto + video</span><span>10% de descuento</span></li>
+            </ul>
+            <p class="note">Entrega del highlight: 10 días hábiles desde el evento.</p>
+          </div>
+          <div class="card">
+            <h3>Extras</h3>
+            <ul class="rows">
+              <li><span>Hora extra de fotografía</span><span>S/ 250</span></li>
+              <li><span>Cobertura con dron</span><span>S/ 350 por hora</span></li>
+              <li><span>Entrega express de fotos en 48 horas</span><span>+30% del paquete de fotos</span></li>
+            </ul>
+            <p class="note">El dron depende del clima y de los permisos del lugar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calc" id="cotizador">
+      <div class="wrap">
+        <p class="label">Cotizador</p>
+        <h2>Tu cotización en segundos</h2>
+        <p class="desc">Elige lo que necesitas y reserva por WhatsApp con el resumen ya escrito.</p>
+        <div class="calc-grid">
+          <form id="calc-form" onsubmit="return false;">
+            <div class="field">
+              <label for="calc-photo">Horas de fotografía</label>
+              <select id="calc-photo">
+                <option value="1">1 hora · S/ 450</option>
+                <option value="2" selected>2 horas · S/ 800</option>
+                <option value="4">Media jornada, hasta 4 horas · S/ 1,500</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-video">Video highlight</label>
+              <select id="calc-video">
+                <option value="0" selected>Sin video</option>
+                <option value="2">Highlight, hasta 2 h de grabación · S/ 450</option>
+                <option value="3">Highlight, 3 h de grabación · S/ 750</option>
+                <option value="4">Highlight, 4 h de grabación · S/ 1,050</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-drone">Dron</label>
+              <select id="calc-drone">
+                <option value="0" selected>Sin dron</option>
+                <option value="1">1 hora · S/ 350</option>
+                <option value="2">2 horas · S/ 700</option>
+                <option value="3">3 horas · S/ 1,050</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="check"><input type="checkbox" id="calc-express"> Entrega express de fotos en 48 horas (+30%)</label>
+            </div>
+            <div class="field">
+              <label class="check"><input type="checkbox" id="calc-invoice"> Necesito factura (suma IGV 18%)</label>
+            </div>
+          </form>
+
+          <div class="quote" aria-live="polite">
+            <ul id="calc-lines"></ul>
+            <div class="total"><span id="calc-total-label">Total</span><span id="calc-total">S/ 0</span></div>
+            <div class="anticipo"><span id="calc-deposit-label">Anticipo para reservar (50%)</span><span id="calc-deposit">S/ 0</span></div>
+            <a class="btn" id="calc-wa" href="https://wa.me/51927929541" target="_blank" rel="noopener noreferrer">Reservar por WhatsApp</a>
+            <p class="fine">La movilidad se cotiza aparte, según la zona. Sin factura se entrega boleta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <p class="label">Condiciones</p>
+        <h2>Lo que conviene saber</h2>
+        <ul class="terms">
+          <li>Precios sin IGV. Si necesitas factura, se suma 18% de IGV. Sin factura se entrega boleta.</li>
+          <li>Anticipo del 50% para reservar la fecha. Con factura, el 50% se calcula sobre el total con IGV. El saldo se paga el día del evento.</li>
+          <li>La movilidad se cotiza aparte, según la zona.</li>
+          <li>Se entregan fotos editadas, sin archivos originales ni material en bruto.</li>
+          <li>Crédito obligatorio en toda publicación de las fotos y los videos.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Aerovisuales 4K · Lima, Perú · <a href="https://wa.me/51927929541" rel="noopener noreferrer">WhatsApp +51 927 929 541</a> · <a href="/">Inicio</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Precios confirmados por Julio (sin IGV). Si cambian, actualizar aquí y en el HTML de arriba.
+    const WA_NUMBER = '51927929541';
+    const PHOTO_PRICE = { 1: 450, 2: 800, 4: 1500 };
+    const PHOTO_NAME = { 1: '1 hora', 2: '2 horas', 4: 'Media jornada (hasta 4 h)' };
+    const VIDEO_BASE = 450;      // highlight, hasta 2 h de grabación
+    const VIDEO_EXTRA_HOUR = 300; // cada hora extra de grabación, máximo 4 h
+    const DRONE_HOUR = 350;
+    const EXPRESS_RATE = 0.3;     // sobre el paquete de fotos
+    const COMBO_DISCOUNT = 0.1;   // foto + video, redondeado a S/ 10
+    const IGV = 0.18;
+
+    const money = (n) => 'S/ ' + Math.round(n).toLocaleString('en-US');
+    const byId = (id) => document.getElementById(id);
+
+    function buildQuote() {
+      const photoH = Number(byId('calc-photo').value);
+      const videoH = Number(byId('calc-video').value);
+      const droneH = Number(byId('calc-drone').value);
+      const express = byId('calc-express').checked;
+      const invoice = byId('calc-invoice').checked;
+
+      const lines = [];
+      const photo = PHOTO_PRICE[photoH];
+      lines.push({ label: 'Fotografía, ' + PHOTO_NAME[photoH], amount: photo });
+      let subtotal = photo;
+
+      if (videoH > 0) {
+        const video = VIDEO_BASE + Math.max(0, videoH - 2) * VIDEO_EXTRA_HOUR;
+        lines.push({ label: 'Video highlight, ' + videoH + ' h de grabación', amount: video });
+        // Mismo redondeo que el cotizador de paquetes: descuento del 10% a múltiplos de S/ 10
+        const combo = Math.round((photo + video) * 9 / 100) * 10;
+        lines.push({ label: 'Descuento foto + video (10%)', amount: combo - (photo + video) });
+        subtotal += combo - photo;
+      }
+      if (droneH > 0) {
+        lines.push({ label: 'Dron, ' + droneH + ' h', amount: droneH * DRONE_HOUR });
+        subtotal += droneH * DRONE_HOUR;
+      }
+      if (express) {
+        const fee = Math.round(photo * EXPRESS_RATE);
+        lines.push({ label: 'Entrega express en 48 horas', amount: fee });
+        subtotal += fee;
+      }
+      const igv = invoice ? Math.round(subtotal * IGV) : 0;
+      const total = subtotal + igv;
+      if (invoice) lines.push({ label: 'IGV (18%)', amount: igv });
+      return { lines, total, deposit: Math.round(total * 50) / 100, invoice };
+    }
+
+    function render() {
+      const q = buildQuote();
+      byId('calc-lines').innerHTML = '';
+      q.lines.forEach((l) => {
+        const li = document.createElement('li');
+        const a = document.createElement('span');
+        const b = document.createElement('span');
+        a.textContent = l.label;
+        b.textContent = (l.amount < 0 ? '- ' : '') + money(Math.abs(l.amount));
+        li.append(a, b);
+        byId('calc-lines').appendChild(li);
+      });
+      byId('calc-total-label').textContent = q.invoice ? 'Total con IGV' : 'Total';
+      byId('calc-total').textContent = money(q.total);
+      byId('calc-deposit-label').textContent = q.invoice ? 'Anticipo para reservar (50% del total con IGV)' : 'Anticipo para reservar (50% del total)';
+      byId('calc-deposit').textContent = money(q.deposit);
+
+      const text = 'Hola, quiero reservar un evento corporativo:\n'
+        + q.lines.map((l) => '- ' + l.label + ': ' + (l.amount < 0 ? '-' : '') + money(Math.abs(l.amount))).join('\n')
+        + '\nTotal' + (q.invoice ? ' con IGV (factura)' : '') + ': ' + money(q.total)
+        + '\nAnticipo 50%: ' + money(q.deposit)
+        + '\n¿Tienen disponibilidad? Fecha: ';
+      byId('calc-wa').href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text);
+    }
+
+    // El video no puede grabar más horas que las de fotografía contratadas.
+    function limitVideo() {
+      const photoH = Number(byId('calc-photo').value);
+      const sel = byId('calc-video');
+      Array.from(sel.options).forEach((o) => { o.disabled = Number(o.value) > photoH && Number(o.value) > 2; });
+      if (sel.selectedOptions[0].disabled) sel.value = '2';
+    }
+
+    ['calc-photo', 'calc-video', 'calc-drone', 'calc-express', 'calc-invoice'].forEach((id) => {
+      byId(id).addEventListener('change', () => { if (id === 'calc-photo') limitVideo(); render(); });
+    });
+    document.querySelectorAll('[data-pick]').forEach((a) => {
+      a.addEventListener('click', () => { byId('calc-photo').value = a.dataset.pick; limitVideo(); render(); });
+    });
+    limitVideo();
+    render();
+  </script>
+</body>
+</html>
