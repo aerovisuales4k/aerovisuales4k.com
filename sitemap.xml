@@ -8,6 +8,14 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- Paquetes corporativos — fotografía y video de eventos de empresa -->
+  <url>
+    <loc>https://www.aerovisuales4k.com/corporativo/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 
   <!-- Media Kit — Landing de ventas -->
   <url>
