@@ -1,0 +1,57 @@
+VERSIÓN EN INGLÉS — AEROVISUALES 4K
+17 de diciembre de 2026 · versión final
+
+QUÉ HAY AQUÍ
+  en/index.html      NUEVO       Página en inglés: home, paquetes y cotizador.
+  index.html         REEMPLAZA   Español: selector ES/EN, sin banner, hero y dos arreglos.
+  sitemap.xml        REEMPLAZA   Agrega la URL /en/.
+  hero-poster.jpg    REEMPLAZA   El que está en el repo es un frame negro. Este es un
+                                 frame real del video, del mismo tamaño (1280x720).
+  LEEME.txt          NUEVO
+
+CÓMO SUBIRLO (GitHub web)
+  1. "Add file > Create new file", escribe "en/index.html" como nombre (la barra
+     crea la carpeta) y pega el contenido. Son ~395 KB: si el editor se pone
+     lento, usa "Add file > Upload files" y arrastra la carpeta "en" completa.
+  2. Reemplaza index.html, sitemap.xml y hero-poster.jpg de la raíz.
+  3. Commit a una rama nueva, no a main.
+
+EL HERO: POR QUÉ SE VEÍAN FRANJAS NEGRAS
+  Eran dos cosas, las dos del archivo, no del diseño:
+  1. hero-loop.mp4 trae una franja negra pegada de ~10% arriba (filas 0-71) y
+     abajo (649-719) de sus 720 px. El video real ocupa 1280x577. Al estirarlo
+     a pantalla completa, las franjas se veían como huecos.
+     Se corrigió con CSS: .hero-video se escala a 125% y se sube 12.5%, así las
+     franjas quedan fuera del cuadro. El video llena la pantalla de borde a borde.
+     Lo ideal a futuro es reexportar el video ya recortado (1280x577, o el 4K
+     recortado): con el archivo actual el zoom es 1.25x y se suaviza un poco.
+  2. hero-poster.jpg era un JPEG de 5 KB completamente negro. Es lo que se ve
+     cuando el navegador no arranca el video solo (modo ahorro en iPhone,
+     conexión lenta). Por eso a veces parecía que faltaba el video.
+
+QUÉ CAMBIÓ EN index.html (la web en español)
+  - Selector ES / EN en el menú de escritorio y en el del celular, con su CSS.
+  - Tres líneas hreflang y una og:locale:alternate para que Google sepa que
+    existe /en/.
+  - Se quitó el banner azul de disponibilidad limitada, con su HTML y su CSS.
+  - El ajuste del hero de arriba (escala del video).
+  - Mensaje de WhatsApp: ahora lleva la fecha y la hora del vuelo. El código
+    leía los campos "fecha-vuelo" y "horario-vuelo", que no existen en la
+    página; los reales son "calc-fecha" y "calc-hora".
+  Nada más. Textos, precios y calculadora quedan igual.
+
+QUÉ CAMBIÓ EN LA VERSIÓN INGLESA (además de la traducción)
+  - El campo de impuesto dice "Tax ID (optional)" y no es obligatorio.
+  - El método de pago preseleccionado es tarjeta. Plin sigue en la lista.
+  - Nota al pie: "USD prices are list prices; the invoice is issued in soles at
+    the exchange rate of the day."
+  - Sin banner, con el hero corregido y con la fecha en el mensaje de WhatsApp.
+
+PRECIOS EN DÓLARES
+  Las tarjetas muestran el dólar primero con las cifras que ya publicas:
+  $120, $280 y $720, con el sol como referencia debajo. Los adicionales
+  (traslado por distrito, hora extra, fotos, IGV, urgencia) se convierten a
+  S/ 3.75, el mismo tipo de cambio que ya usan $120 y $280.
+
+LO QUE TODAVÍA NO HAY
+  Pago con tarjeta. El botón sigue cerrando por WhatsApp, igual que en español.

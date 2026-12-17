@@ -8,6 +8,14 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- Versión en inglés — home, paquetes y cotizador -->
+  <url>
+    <loc>https://www.aerovisuales4k.com/en/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Paquetes corporativos — fotografía y video de eventos de empresa -->
   <url>
     <loc>https://www.aerovisuales4k.com/corporativo/</loc>

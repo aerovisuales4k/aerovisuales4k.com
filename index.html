@@ -11,6 +11,9 @@
   <meta name="author" content="Julio César Cornejo — Aerovisuales 4K">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.aerovisuales4k.com/">
+  <link rel="alternate" hreflang="es" href="https://www.aerovisuales4k.com/">
+  <link rel="alternate" hreflang="en" href="https://www.aerovisuales4k.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.aerovisuales4k.com/">
 
   <!-- ═══ GOOGLE ANALYTICS 4 ═══ -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ER6HD62CR3"></script>
@@ -40,6 +43,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Aerovisuales 4K — Drone volando sobre Lima al atardecer">
   <meta property="og:locale" content="es_PE">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="Aerovisuales 4K">
 
   <!-- ═══ TWITTER CARD ═══ -->
@@ -1783,6 +1787,32 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
   .newsletter-btn { width: 100%; text-align: center; }
 }
 </style>
+<style>
+  /* ═══ LANGUAGE SWITCH (ES / EN) ═══ */
+  .lang-switch {
+    display: flex; align-items: center; gap: 2px;
+    padding: 0 8px; font-family: var(--fm);
+    font-size: 11px; letter-spacing: 0.08em;
+  }
+  .lang-switch a {
+    color: rgba(225,225,220,0.45); text-decoration: none;
+    padding: 6px 3px; transition: color 0.2s;
+  }
+  .lang-switch a:hover { color: var(--sand); }
+  .lang-switch a.active {
+    color: var(--sand);
+    box-shadow: inset 0 -1px 0 var(--sand);
+  }
+  .lang-switch span { color: rgba(225,225,220,0.25); font-size: 10px; }
+
+  /* ═══ HERO VIDEO ═══ */
+  /* El archivo hero-loop.mp4 trae una franja negra pegada de ~10% arriba
+     (filas 0-71) y abajo (649-719) de sus 720 px. Escalarlo a 125% y subirlo
+     12.5% deja las franjas fuera del hero, así el video llena la pantalla de
+     borde a borde. El póster usa los mismos números porque es un frame del
+     mismo video. */
+  .hero-video { top: -12.5%; bottom: auto; height: 125%; }
+</style>
 </head>
 <body>
 
@@ -1810,6 +1840,9 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
       <a href="#calculadora">Cotizador</a>
               <a href="#proceso">Proceso</a>
       <a href="#aliados">Sé un aliado</a>
+      <div class="lang-switch" aria-label="Idioma / Language">
+        <a href="/" class="active" hreflang="es" lang="es" aria-current="page">ES</a><span>/</span><a href="/en/" hreflang="en" lang="en">EN</a>
+      </div>
       <a href="#paquetes" class="nav-cta">Cotizar proyecto</a>
     </div>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">
@@ -1826,17 +1859,9 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
   <a href="#proceso" onclick="closeMobile()">Proceso</a>
   <a href="#aliados" onclick="closeMobile()">Sé un aliado</a>
   <a href="#contacto" onclick="closeMobile()">Contacto</a>
+  <a href="/en/" hreflang="en" onclick="closeMobile()">English</a>
 </div>
 
-
-<!-- ═══ URGENCY BANNER ═══ -->
-<div style="background:#2D5FA0;padding:0 2.5rem;text-align:center;height:41px;display:flex;align-items:center;justify-content:center;overflow:hidden;box-sizing:border-box;">
-  <p style="font-family:'DM Mono',ui-monospace,monospace;font-size:12px;letter-spacing:0.08em;color:white;margin:0;">
-    ⚡ DISPONIBILIDAD LIMITADA — Solo <strong>3 slots disponibles</strong> esta semana en Lima · 
-    <a href="https://wa.me/51927929541?text=Quiero%20reservar%20mi%20slot%20de%20grabacion"
-       style="color:#E1E1DC;text-decoration:underline;" target="_blank" rel="noopener">Reserva el tuyo ahora</a>
-  </p>
-</div>
 
 <!-- ═══ HERO ═══ -->
 <section class="hero" id="hero">
@@ -3441,8 +3466,8 @@ function updatePriceDisplay(){
   const ruc    = document.getElementById('user-ruc').value||'No provisto';
   const email  = document.getElementById('user-email').value||'No provisto';
   const cc     = document.getElementById('user-cc-email').value;
-  const fecha  = document.getElementById('fecha-vuelo')?.value;
-  const horario= document.getElementById('horario-vuelo')?.value;
+  const fecha  = document.getElementById('calc-fecha')?.value;
+  const horario= document.getElementById('calc-hora')?.value;
   const nota   = document.getElementById('reserva-nota')?.value;
   const direccion = document.getElementById('calc-direccion')?.value || '';
   const addonsLabel = activeAddons.size>0
@@ -3598,7 +3623,7 @@ function validateDate(){
 function updateReservaSummary(pkg, total, anticipo, fechaStr, horario, distrito){
   const el = document.getElementById('reserva-summary');
   if(!el) return;
-  const fecha = document.getElementById('fecha-vuelo')?.value;
+  const fecha = document.getElementById('calc-fecha')?.value;
   if(!fecha){
     el.textContent = 'Selecciona fecha y paquete para ver el resumen.';
     return;
