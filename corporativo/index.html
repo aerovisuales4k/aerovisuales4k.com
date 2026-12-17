@@ -6,12 +6,15 @@
   <title>Fotografía y video para eventos corporativos en Lima | Aerovisuales 4K</title>
   <meta name="description" content="Paquetes de fotografía y video para eventos de empresa en Lima: desde S/ 450 la hora. 80 fotos editadas por hora, highlight de video y dron opcional. Cotiza y reserva por WhatsApp.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://www.aerovisuales4k.com/corporativo/">
+  <link rel="canonical" href="https://aerovisuales4k.com/corporativo/">
+  <link rel="alternate" hreflang="es" href="https://aerovisuales4k.com/corporativo/">
+  <link rel="alternate" hreflang="en" href="https://aerovisuales4k.com/en/corporativo/">
+  <link rel="alternate" hreflang="x-default" href="https://aerovisuales4k.com/corporativo/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:title" content="Fotografía y video para eventos corporativos en Lima | Aerovisuales 4K">
   <meta property="og:description" content="Paquetes desde S/ 450: fotos editadas, highlight de video y dron opcional. Reserva por WhatsApp.">
   <meta property="og:image" content="https://www.aerovisuales4k.com/og-image.jpg">
-  <meta property="og:url" content="https://www.aerovisuales4k.com/corporativo/">
+  <meta property="og:url" content="https://aerovisuales4k.com/corporativo/">
   <meta property="og:type" content="website">
 
   <style>
@@ -115,13 +118,23 @@
       .cols { grid-template-columns: repeat(2, 1fr); }
       .calc-grid { grid-template-columns: 1fr 1fr; align-items: start; }
     }
+
+    /* ── SELECTOR DE IDIOMA ── */
+    .top-right { display: flex; align-items: center; gap: 1rem; }
+    .lang-switch { display: flex; align-items: center; gap: 5px; font-family: var(--fm); font-size: 12px; letter-spacing: 0.08em; }
+    .lang-switch a { color: var(--sand); opacity: 0.55; text-decoration: none; }
+    .lang-switch a:hover, .lang-switch a.active { opacity: 1; }
+    .lang-switch span { color: var(--sand); opacity: 0.25; }
   </style>
 </head>
 <body>
   <header class="top">
     <div class="top-inner">
       <a class="brand" href="/">AEROVISUALES 4K</a>
-      <a class="top-back" href="/">Volver al sitio</a>
+      <div class="top-right">
+        <div class="lang-switch" aria-label="Idioma"><a href="/corporativo/" class="active" hreflang="es" lang="es" aria-current="page">ES</a><span>/</span><a href="/en/corporativo/" hreflang="en" lang="en">EN</a></div>
+        <a class="top-back" href="/">Volver al sitio</a>
+      </div>
     </div>
   </header>
 

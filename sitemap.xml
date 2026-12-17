@@ -24,6 +24,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Corporativo en inglés -->
+  <url>
+    <loc>https://aerovisuales4k.com/en/corporativo/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 
   <!-- Media Kit — Landing de ventas -->
   <url>
