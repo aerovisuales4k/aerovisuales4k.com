@@ -3,14 +3,14 @@
 
   <!-- Página principal -->
   <url>
-    <loc>https://www.aerovisuales4k.com/</loc>
+    <loc>https://aerovisuales4k.com/</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <!-- Versión en inglés — home, paquetes y cotizador -->
   <url>
-    <loc>https://www.aerovisuales4k.com/en/</loc>
+    <loc>https://aerovisuales4k.com/en/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -18,7 +18,7 @@
 
   <!-- Paquetes corporativos — fotografía y video de eventos de empresa -->
   <url>
-    <loc>https://www.aerovisuales4k.com/corporativo/</loc>
+    <loc>https://aerovisuales4k.com/corporativo/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -27,7 +27,7 @@
 
   <!-- Media Kit — Landing de ventas -->
   <url>
-    <loc>https://www.aerovisuales4k.com/mediakit/</loc>
+    <loc>https://aerovisuales4k.com/mediakit/</loc>
     <lastmod>2026-06-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -35,7 +35,7 @@
 
   <!-- Artículo GEO #1 — Precios de dron en Lima 2026 -->
   <url>
-    <loc>https://www.aerovisuales4k.com/articulo-cuanto-cuesta-dron-lima-2026/</loc>
+    <loc>https://aerovisuales4k.com/articulo-cuanto-cuesta-dron-lima-2026/</loc>
     <lastmod>2026-05-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -43,7 +43,7 @@
 
   <!-- Artículo GEO #2 — Por qué tu piloto DEBE ser certificado DGAC -->
   <url>
-    <loc>https://www.aerovisuales4k.com/articulo-piloto-certificado-dgac-peru/</loc>
+    <loc>https://aerovisuales4k.com/articulo-piloto-certificado-dgac-peru/</loc>
     <lastmod>2026-05-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -51,7 +51,7 @@
 
   <!-- Artículo GEO #3 — Video aéreo para inmobiliarias: guía 2026 -->
   <url>
-    <loc>https://www.aerovisuales4k.com/articulo-video-aereo-inmobiliarias-guia-2026/</loc>
+    <loc>https://aerovisuales4k.com/articulo-video-aereo-inmobiliarias-guia-2026/</loc>
     <lastmod>2026-05-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -59,7 +59,7 @@
 
   <!-- Artículo GEO #4 — Producción aérea en todo el Perú -->
   <url>
-    <loc>https://www.aerovisuales4k.com/articulo-produccion-aerea-todo-peru/</loc>
+    <loc>https://aerovisuales4k.com/articulo-produccion-aerea-todo-peru/</loc>
     <lastmod>2026-05-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -67,10 +67,51 @@
 
   <!-- Artículo GEO #5 — Por qué la línea Pro en drones importa -->
   <url>
-    <loc>https://www.aerovisuales4k.com/articulo-linea-pro-drones-importante/</loc>
+    <loc>https://aerovisuales4k.com/articulo-linea-pro-drones-importante/</loc>
     <lastmod>2026-06-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <!-- ═══ BLOGS EN INGLÉS ═══ -->
+  <!-- Drone prices in Lima 2026 -->
+  <url>
+    <loc>https://aerovisuales4k.com/en/drone-video-cost-lima-2026/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Why the Pro line in drones matters -->
+  <url>
+    <loc>https://aerovisuales4k.com/en/why-the-pro-drone-line-matters/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- DGAC certification guide -->
+  <url>
+    <loc>https://aerovisuales4k.com/en/dgac-certified-drone-pilot-peru/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Aerial production across Peru -->
+  <url>
+    <loc>https://aerovisuales4k.com/en/aerial-production-all-peru/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Aerial video for real estate -->
+  <url>
+    <loc>https://aerovisuales4k.com/en/real-estate-aerial-video-guide-2026/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
 </urlset>
