@@ -747,7 +747,7 @@ function fmtMoney(n) {
 function pkgClass(p) {
   if (!p) return '';
   if (p.includes('Raw'))       return 'pkg-raw';
-  if (p.includes('Signature')) return 'pkg-sig';
+  if (p.includes('Signature') || p.includes('Inmobiliaria')) return 'pkg-sig';
   return 'pkg-aerial';
 }
 function estadoClass(e) {

@@ -429,7 +429,7 @@ TRIGGER: Flag cliente_material_entregado = true (desde Flujo 1 ACCIÓN 3)
 │     Estructura:
 │        • Referido compra Raw Air (S/450) → Tú ganas S/50
 │        • Referido compra Aerial Ready (S/1,050) → Tú ganas S/150
-│        • Referido compra Signature (S/1,875) → Tú ganas S/300
+│        • Referido compra Producción Inmobiliaria (S/2,500) → Tú ganas S/300
 │     Link: Único referral_code por cliente (stored in Supabase)
 │
 ├─ ACCIÓN 4 [IF Referido Compra]
@@ -441,8 +441,8 @@ TRIGGER: Flag cliente_material_entregado = true (desde Flujo 1 ACCIÓN 3)
 ├─ ACCIÓN 5 [Day 60: Upsell Dinámico]
 │  └─ Lógica:
 │     ├─ Si compró Raw Air → Ofrecer: "Upgrade a Aerial Ready: S/600 más"
-│     ├─ Si compró Aerial Ready → Ofrecer: "Full Signature: S/825 más"
-│     └─ Si compró Signature → Ofrecer: "2do video: 15% descuento"
+│     ├─ Si compró Aerial Ready → Ofrecer: "Full Producción Inmobiliaria: S/1,450 más"
+│     └─ Si compró Producción Inmobiliaria → Ofrecer: "2do video: 15% descuento"
 │     
 │     Email: Personalizado según histórico
 │     Adjunto: Comparador_Paquetes.html (mostrar diferencias)
@@ -461,7 +461,7 @@ METRICS:
 - VIP conversion rate: ~30% de clientes
 - Referido conversion: ~20% (depende del cliente)
 - Repeat purchase: ~40% dentro de 12 meses
-- Lifetime value: Cliente inicial S/1,875 → S/5,000+ en 2 años
+- Lifetime value: Cliente inicial S/2,500 → S/5,000+ en 2 años
 ```
 
 ---
