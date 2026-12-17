@@ -111,7 +111,7 @@
       "@type": "City",
       "name": "Lima"
     },
-    "priceRange": "S/ 450 – S/ 1,875",
+    "priceRange": "S/ 450 – S/ 2,500",
     "currenciesAccepted": "PEN, USD",
     "paymentAccepted": "Transferencia bancaria, Yape, Plin, Efectivo",
     "openingHoursSpecification": {
@@ -167,10 +167,10 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Signature Aerial",
-            "description": "Producción completa: piloto de dron + filmmaker en tierra, edición cinematográfica, música licenciada, 3 videos de 1 min en 16:9, 1:1 y 9:16. Estándar inmobiliario Perú."
+            "name": "Producción Inmobiliaria",
+            "description": "Producción completa: piloto de dron + filmmaker en tierra, edición y colorización cinematográfica, entrega en 3 formatos (vertical, horizontal y cuadrado), música licenciada y traslado incluido en Lima."
           },
-          "price": "1875",
+          "price": "2500",
           "priceCurrency": "PEN",
           "availability": "https://schema.org/InStock"
         }
@@ -2351,16 +2351,16 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
     </div>
     <div class="pkg" id="pkg-signature">
       <div class="pkg-tag">PREMIUM</div>
-      <div class="pkg-name">Signature Aerial</div>
+      <div class="pkg-name">Producción Inmobiliaria</div>
       <div class="pkg-subtitle">Producción completa: dron + filmmaker en tierra. El estándar del sector.</div>
       <div class="pkg-price-row">
-        <span class="pkg-price">S/ 1,875</span>
+        <span class="pkg-price">S/ 2,500</span>
         <span class="pkg-currency">PEN</span>
       </div>
-      <div class="pkg-usd">aprox. $500 USD · estándar inmobiliario Perú</div>
+      <div class="pkg-usd">aprox. $720 USD · estándar inmobiliario Perú</div>
       <ul class="pkg-features">
         <li><span class="pkg-inc">✓</span>Piloto de dron + filmmaker en tierra</li>
-        <li><span class="pkg-inc">✓</span>3 videos de 1 min · 16:9 · 1:1 · 9:16</li>
+        <li><span class="pkg-inc">✓</span>3 formatos de 1 min · horizontal 16:9 · cuadrado 1:1 · vertical 9:16</li>
         <li><span class="pkg-inc">✓</span>Edición + colorización cinematográfica</li>
         <li><span class="pkg-inc">✓</span>Música licenciada incluida</li>
         <li><span class="pkg-inc">✓</span>Briefing estratégico previo 30 min</li>
@@ -2368,10 +2368,10 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
         <li><span class="pkg-inc">✓</span>Traslado Lima incluido</li>
       </ul>
       <div class="pkg-ideal">Ideal para: inmobiliarias, campañas publicitarias y lanzamientos de proyecto.</div>
-      <a href="#calculadora" class="pkg-btn" onclick="selectPkgFromCard(2);return false;">Elegir Signature <span style="font-size:10px;opacity:0.7;">↓ Ver precio exacto</span></a>
+      <a href="#calculadora" class="pkg-btn" onclick="selectPkgFromCard(2);return false;">Elegir Producción Inmobiliaria <span style="font-size:10px;opacity:0.7;">↓ Ver precio exacto</span></a>
     </div>
   </div>
-  <p class="pkg-note reveal">* Traslado fuera Lima Centro: desde S/ 40 adicionales · Revisión extra (Aerial Ready): S/ 80 c/u · Reprogramación por clima: sin penalidad · Anticipo: 50% para confirmar · Validez: 7 días</p>
+  <p class="pkg-note reveal">* Traslado fuera Lima Centro: desde S/ 40 adicionales (en Producción Inmobiliaria, traslado incluido en todo Lima) · Revisión extra (Aerial Ready): S/ 80 c/u · Reprogramación por clima: sin penalidad · Anticipo: 50% para confirmar · Validez: 7 días</p>
     <p class="pkg-note reveal">¿Cubres un evento de empresa? Mira los <a href="/corporativo/" style="color:var(--blue);font-weight:600">paquetes de fotografía y video corporativo</a>, desde S/ 450.</p>
 </section>
 
@@ -2993,7 +2993,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 const PKGS = [
   {id:0, name:'Raw Air',        tagline:'El vuelo. Sin más.',          price:450,  delivery:'24h', eyebrow:'BÁSICO'},
   {id:1, name:'Aerial Ready',   tagline:'Listo para publicar.',         price:1050, delivery:'48h', eyebrow:'MÁS POPULAR'},
-  {id:2, name:'Signature Aerial',tagline:'Dron + filmmaker. 3 formatos.',price:1875, delivery:'5 días', eyebrow:'COMPLETO'},
+  {id:2, name:'Producción Inmobiliaria',tagline:'Dron + filmmaker en tierra. 3 formatos.',price:2500, delivery:'5 días', eyebrow:'COMPLETO'},
 ];
 const ADDONS = [
   {id:'urgencia',  label:'Urgencia / mismo día',         price:150, desc:'Confirmación en menos de 2h'},
@@ -3040,7 +3040,7 @@ const TABLE_ROWS = [
     {label:'Validez propuesta',sub:'',        vals:['7 días','7 días','7 días'],                                           types:['text','text','text']},
   ]},
   {group:'Precio y condiciones', rows:[
-    {label:'Precio base',  sub:'',            vals:['S/ 450','S/ 1,050','S/ 1,875'],                                      types:['text','text','text']},
+    {label:'Precio base',  sub:'',            vals:['S/ 450','S/ 1,050','S/ 2,500'],                                      types:['text','text','text']},
     {label:'Anticipo',     sub:'para confirmar', vals:['50% = S/ 225','50% = S/ 525','50% = S/ 937'],                     types:['text','text','text']},
     {label:'Clima',        sub:'sin penalidad', vals:[true,true,true],                                                    types:['bool','bool','bool']},
     {label:'Contrato',     sub:'incluido',     vals:[true,true,true],                                                     types:['bool','bool','bool']},
@@ -3056,16 +3056,16 @@ const SECTORS = ['Todos','Inmobiliaria','Retail','Eventos','Corporativo','Public
 const SECTOR_RECS = {
   'Todos':      'Selecciona un sector para ver la recomendación específica para tu industria.',
   'Inmobiliaria':'Para inmobiliarias que venden departamentos o lotes: <strong>Aerial Ready</strong> es el estándar. El cliente necesita ver el entorno — edición + color listos para publicar en redes y web.',
-  'Retail':     'Aperturas y eventos de centro comercial: <strong>Aerial Ready</strong> o <strong>Signature</strong> según el presupuesto del evento. Si hay patrocinadores, considera la licencia de publicidad pagada (+S/ 200).',
+  'Retail':     'Aperturas y eventos de centro comercial: <strong>Aerial Ready</strong> o <strong>Producción Inmobiliaria</strong> según el presupuesto del evento. Si hay patrocinadores, considera la licencia de publicidad pagada (+S/ 200).',
   'Eventos':    'Para eventos deportivos, sociales o convenciones: <strong>Aerial Ready</strong> incluye el clip listo para el día siguiente. Si el evento tiene sponsors, agrega la licencia de publicidad.',
-  'Corporativo':'Video institucional para universidades, clínicas o constructoras: <strong>Signature Aerial</strong> si quieren un producto editorial terminado. <strong>Aerial Ready</strong> si tienen equipo de post.',
+  'Corporativo':'Video institucional para universidades, clínicas o constructoras: <strong>Producción Inmobiliaria</strong> si quieren un producto editorial terminado. <strong>Aerial Ready</strong> si tienen equipo de post.',
   'Publicidad': 'Para agencias y productoras: <strong>Raw Air</strong> si tienen colorista propio. <strong>Aerial Ready</strong> si necesitan entrega rápida. Agrega licencia de publicidad pagada si el material va a ads.',
 };
 const CASES = [
   {num:'01',sector:'INMOBILIARIA',client:'V&V Inmobiliaria',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'37 videos de venta de departamentos en Lima desde 2019. El cliente recibe el material listo para publicar en portal inmobiliario y redes el mismo día.',outcome:'Relación sostenida de 6 años · cliente más fiel del portafolio'},
   {num:'02',sector:'RETAIL · GRUPO PARQUE ARAUCO',client:'Larcomar',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'Cobertura aérea de eventos y campañas para el centro comercial de Miraflores. 8 videos de eventos de temporada para redes del cliente.',outcome:'8 videos producidos · recontratados para cada temporada'},
   {num:'03',sector:'EVENTOS DEPORTIVOS',client:'Maratón Asia / Toyota',pkg:0,pkgName:'Raw Air',pkgColor:'#4578C0',detail:'Grabación aérea del recorrido de la maratón desde Lima hasta Asia, Cañete. Material RAW para la producción de ACME Studio.',outcome:'Producción integrada con equipo de agencia · flujo rápido'},
-  {num:'04',sector:'OIL & GAS',client:'Hunt Oil Company of Perú',pkg:2,pkgName:'Signature Aerial',pkgColor:'#7B5E3A',detail:'Campaña corporativa institucional para Hunt Oil. Producción completa con brief estratégico, edición y colorización para web y comunicaciones internas.',outcome:'Producción completa en 5 días · aprobación en primera revisión'},
+  {num:'04',sector:'OIL & GAS',client:'Hunt Oil Company of Perú',pkg:2,pkgName:'Producción Inmobiliaria',pkgColor:'#7B5E3A',detail:'Campaña corporativa institucional para Hunt Oil. Producción completa con brief estratégico, edición y colorización para web y comunicaciones internas.',outcome:'Producción completa en 5 días · aprobación en primera revisión'},
   {num:'05',sector:'EDUCACIÓN',client:'Universidad César Vallejo',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'Spot de promoción institucional con perspectiva aérea de las instalaciones del campus. Entrega en 48h con versión horizontal y vertical.',outcome:'Entrega en plazo · versión redes y web incluidas'},
   {num:'06',sector:'CONSTRUCCIÓN',client:'TNC Contratistas (Wong)',pkg:0,pkgName:'Raw Air',pkgColor:'#4578C0',detail:'Documentación fotográfica aérea del avance de obra al 90% del proyecto Wong Chacarilla. Material RAW para el informe del cliente final.',outcome:'Documentación de obra · entregada en 24h'},
 ];
@@ -3101,7 +3101,7 @@ const QUIZ_STEPS = [
 ];
 const QUIZ_LOGIC = (answers) => {
   const [tipo, post, tiempo] = answers;
-  if(post==='full') return {pkg:2, reason:'Tu proyecto necesita un producto editorial terminado: brief estratégico, música, motion graphics y revisiones ilimitadas. Signature Aerial es la opción correcta.'};
+  if(post==='full') return {pkg:2, reason:'Tu proyecto necesita un producto editorial terminado: brief estratégico, música, motion graphics y revisiones ilimitadas. Producción Inmobiliaria es la opción correcta.'};
   if(post==='tiene_post' && tiempo!=='urgente') return {pkg:0, reason:'Como tienes equipo de post, Raw Air te da el material RAW en D-Log en 24h y tu equipo hace el resto. Es la opción más eficiente para tu flujo.'};
   if(tipo==='publicidad') return {pkg:1, reason:'Para campañas publicitarias, Aerial Ready incluye edición, colorización y las versiones horizontal y vertical listas para subir a redes y entregar al cliente.'};
   if(tiempo==='urgente') return {pkg:0, reason:'Si necesitas el material en menos de 12 horas, Raw Air te lo entrega sin pasar por post. Agrega el add-on de Urgencia (+S/ 150) para garantizar la prioridad.'};
@@ -3356,7 +3356,7 @@ function onComprobanteChange(){
     }
   }
   // Actualizar subtítulos con monto de traslado real
-  const traslado = parseFloat(document.getElementById('calc-distrito')?.selectedOptions[0]?.dataset?.price || 0);
+  const traslado = (PKGS[calcPkg] && PKGS[calcPkg].id === 2) ? 0 : parseFloat(document.getElementById('calc-distrito')?.selectedOptions[0]?.dataset?.price || 0);
   if(traslado > 0){
     document.getElementById('pago-f15-sub').textContent = `Anticipo traslado S/${traslado.toFixed(2)} ahora · saldo a 15 días de entrega`;
     document.getElementById('pago-f30-sub').textContent = `Anticipo traslado S/${traslado.toFixed(2)} ahora · saldo a 30 días de entrega`;
@@ -3390,7 +3390,10 @@ function updatePriceDisplay(){
   // 2. Obtener transporte (ida + vuelta del Excel)
   const distSelect = document.getElementById('calc-distrito');
   const selOpt = distSelect.options[distSelect.selectedIndex];
-  const transporteTotal = parseFloat(selOpt.getAttribute('data-price'))||0;
+  const transporteBase = parseFloat(selOpt.getAttribute('data-price'))||0;
+  // Producción Inmobiliaria (id 2): traslado incluido dentro de Lima
+  const trasladoIncluido = (pkg.id === 2);
+  const transporteTotal = trasladoIncluido ? 0 : transporteBase;
   const distritoName = selOpt.getAttribute('data-name')||'';
   const horarioSurcharge = getHorarioSurcharge();
   const sameDaySurcharge = getSameDaySurcharge();
@@ -3413,7 +3416,8 @@ function updatePriceDisplay(){
     const a = ADDONS.find(x=>x.id===id);
     if(a) breakdown += `<div class="pd-row addon"><span class="pd-row-label">${a.label}</span><span class="pd-row-val addon-val">+S/ ${a.price}</span></div>`;
   });
-  if(transporteTotal>0) breakdown += `<div class="pd-row"><span class="pd-row-label">Transporte · ${distritoName}</span><span class="pd-row-val">S/ ${transporteTotal.toFixed(2)}</span></div>`;
+  if(trasladoIncluido && distritoName) breakdown += `<div class="pd-row"><span class="pd-row-label">Transporte · ${distritoName}</span><span class="pd-row-val">Incluido</span></div>`;
+  else if(transporteTotal>0) breakdown += `<div class="pd-row"><span class="pd-row-label">Transporte · ${distritoName}</span><span class="pd-row-val">S/ ${transporteTotal.toFixed(2)}</span></div>`;
   if(horarioSurcharge>0) breakdown += `<div class="pd-row addon"><span class="pd-row-label">🌙 Horario extralaboral</span><span class="pd-row-val addon-val">+S/ 100.00</span></div>`;
   if(sameDaySurcharge>0) breakdown += `<div class="pd-row addon"><span class="pd-row-label">⚡ Urgencia mismo día</span><span class="pd-row-val addon-val">+S/ 150</span></div>`;
   if(horasExtra>0) breakdown += `<div class="pd-row addon"><span class="pd-row-label">⏱ Horas adicionales (${horasVuelo-1}h × S/ ${HORA_EXTRA_PRECIO})</span><span class="pd-row-val addon-val">+S/ ${horasExtra.toLocaleString()}</span></div>`;
@@ -3423,7 +3427,7 @@ function updatePriceDisplay(){
   document.getElementById('pd-breakdown').innerHTML = breakdown;
   document.getElementById('pd-total').textContent = Math.round(total).toLocaleString();
   const metodoPago = document.querySelector('input[name="metodo_pago"]:checked')?.value || 'yape';
-  const trasladoVal = parseFloat(document.getElementById('calc-distrito')?.selectedOptions[0]?.dataset?.price || 0);
+  const trasladoVal = trasladoIncluido ? 0 : parseFloat(document.getElementById('calc-distrito')?.selectedOptions[0]?.dataset?.price || 0);
   let anticipoHTML = '';
   if(metodoPago === 'factura_15' && trasladoVal > 0){
     anticipoHTML = `Anticipo traslado: <span>S/ ${trasladoVal.toFixed(2)}</span> · Saldo a 15 días: <span>S/ ${Math.round(total).toLocaleString()}</span>`;
@@ -3459,7 +3463,7 @@ function updatePriceDisplay(){
     `▸ Duración: ${horasVuelo} hora${horasVuelo>1?'s':''}${horasVuelo>1?' · +S/ '+((horasVuelo-1)*HORA_EXTRA_PRECIO).toLocaleString():''}`,
     fotoActiva ? `▸ Fotografía: ${fotoCantidad} fotos ${FOTO_TIPOS.find(t=>t.id===fotoTipo)?.label||''} — S/ ${calcFotoPrice().toLocaleString()}` : '',
     `▸ Adicionales: ${addonsLabel}`,
-    distritoName ? `▸ Traslado: ${distritoName} — S/ ${transporteTotal.toFixed(2)}` : '',
+    distritoName ? (trasladoIncluido ? `▸ Traslado: ${distritoName} — incluido` : `▸ Traslado: ${distritoName} — S/ ${transporteTotal.toFixed(2)}`) : '',
     direccion ? `▸ Dirección exacta: ${direccion}` : '',
     horarioSurcharge > 0 ? `▸ Horario extralaboral: +S/ 100` : '',
     `▸ Comprobante: ${esFactura?'Factura + IGV':'Boleta / RxH'}`,
@@ -3531,7 +3535,7 @@ function updatePriceDisplay(){
     const pkg = PKGS[calcPkg];
     const distritoEl = document.getElementById('calc-distrito');
     const distritoName = distritoEl?.options[distritoEl.selectedIndex]?.dataset?.name || '';
-    const distritoPrice = parseFloat(distritoEl?.options[distritoEl.selectedIndex]?.dataset?.price || 0);
+    const distritoPrice = (pkg.id === 2) ? 0 : parseFloat(distritoEl?.options[distritoEl.selectedIndex]?.dataset?.price || 0);
     const addonTotal = activeAddons.reduce((s, id) => {
       const a = ADDONS.find(x => x.id === id);
       return s + (a ? a.price : 0);
@@ -3548,8 +3552,8 @@ function updatePriceDisplay(){
         ? new Date(fv + 'T00:00:00').toLocaleDateString('es-PE', {day:'numeric', month:'long'}) + (hv ? ' · ' + hv : '')
         : 'Por confirmar';
     }
-    sumTransport.textContent = distritoName ? `${distritoName} · S/ ${distritoPrice.toFixed(0)}` : 'Sin traslado / me movilizo solo';
-    sumTotal.textContent = `S/ \${total.toLocaleString()}`;
+    sumTransport.textContent = distritoName ? (pkg.id === 2 ? `${distritoName} · incluido` : `${distritoName} · S/ ${distritoPrice.toFixed(0)}`) : 'Sin traslado / me movilizo solo';
+    sumTotal.textContent = `S/ ${total.toLocaleString()}`;
   }
 
 

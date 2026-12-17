@@ -66,7 +66,7 @@ Cuando un cliente confirma un paquete, Julio **llena cada documento manualmente,
 
 | Campo | Dónde aparece | Tipo |
 |---|---|---|
-| `paquete` | Recibo, Contrato, Certificado | Enum: "Raw Air" / "Aerial Ready" / "Signature Aerial" |
+| `paquete` | Recibo, Contrato, Certificado | Enum: "Raw Air" / "Aerial Ready" / "Producción Inmobiliaria" (antes "Signature Aerial") |
 | `precio_paquete` | Recibo, Contrato | Number |
 | `servicios_adicionales` | Recibo, Contrato | String |
 | `total` | Recibo, Contrato, Certificado | Number |
@@ -107,7 +107,7 @@ Mismo flujo que Raw Air, PERO:
   - Email entrega: Incluye link descarga del video editado + versión RAW
 ```
 
-### PAQUETE 3: Signature Aerial (S/ 1,875)
+### PAQUETE 3: Producción Inmobiliaria (S/ 2,500)
 **Características:** Todo + 3 formatos + música + 2 revisiones, entrega 5 días
 
 ```
@@ -144,8 +144,8 @@ Mismo flujo que Aerial Ready, PERO:
     direccion_exacta: "Jr. Libertadores 456, Miraflores"
   },
   paquete: {
-    tipo: "Signature Aerial",
-    precio: 1875,
+    tipo: "Producción Inmobiliaria",
+    precio: 2500,
     servicios_adicionales: "Urgencia +150",
     total: 2025,
     anticipo_50: 1012.50,
@@ -157,7 +157,7 @@ Mismo flujo que Aerial Ready, PERO:
     contrato: "2026-06-10 16:05",
     instrucciones: "2026-06-13",       // 3 días antes
     recordatorio: "2026-06-15",        // 1 día antes
-    entrega: "2026-06-22",             // 5 días después (Signature)
+    entrega: "2026-06-22",             // 5 días después (Producción Inmobiliaria)
     certificado: "2026-06-16 19:00"    // post-vuelo
   }
 }

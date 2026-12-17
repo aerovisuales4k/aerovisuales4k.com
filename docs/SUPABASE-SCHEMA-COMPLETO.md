@@ -69,7 +69,7 @@ CREATE TABLE leads_captacion (
 
   -- DATOS ECONÓMICOS
   paquete_tipo            VARCHAR(50),
-    -- Valores: 'Raw Air' | 'Aerial Ready' | 'Signature Aerial'
+    -- Valores: 'Raw Air' | 'Aerial Ready' | 'Producción Inmobiliaria' (histórico: 'Signature Aerial')
   paquete_precio          DECIMAL(10,2),
   servicios_adicionales   TEXT,  -- JSON: [{servicio, precio}]
   monto_total             DECIMAL(10,2),
