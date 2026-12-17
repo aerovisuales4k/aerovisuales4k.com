@@ -1,57 +1,36 @@
-VERSIÓN EN INGLÉS — AEROVISUALES 4K
-17 de diciembre de 2026 · versión final
+ARREGLO DEL DOMINIO www — Aerovisuales 4K
+17 de diciembre de 2026
 
-QUÉ HAY AQUÍ
-  en/index.html      NUEVO       Página en inglés: home, paquetes y cotizador.
-  index.html         REEMPLAZA   Español: selector ES/EN, sin banner, hero y dos arreglos.
-  sitemap.xml        REEMPLAZA   Agrega la URL /en/.
-  hero-poster.jpg    REEMPLAZA   El que está en el repo es un frame negro. Este es un
-                                 frame real del video, del mismo tamaño (1280x720).
-  LEEME.txt          NUEVO
+DOS ARCHIVOS. Los dos reemplazan a los que ya están en el repositorio:
 
-CÓMO SUBIRLO (GitHub web)
-  1. "Add file > Create new file", escribe "en/index.html" como nombre (la barra
-     crea la carpeta) y pega el contenido. Son ~395 KB: si el editor se pone
-     lento, usa "Add file > Upload files" y arrastra la carpeta "en" completa.
-  2. Reemplaza index.html, sitemap.xml y hero-poster.jpg de la raíz.
-  3. Commit a una rama nueva, no a main.
+  index.html        -> reemplaza el index.html de la raíz
+  en/index.html     -> reemplaza el en/index.html
 
-EL HERO: POR QUÉ SE VEÍAN FRANJAS NEGRAS
-  Eran dos cosas, las dos del archivo, no del diseño:
-  1. hero-loop.mp4 trae una franja negra pegada de ~10% arriba (filas 0-71) y
-     abajo (649-719) de sus 720 px. El video real ocupa 1280x577. Al estirarlo
-     a pantalla completa, las franjas se veían como huecos.
-     Se corrigió con CSS: .hero-video se escala a 125% y se sube 12.5%, así las
-     franjas quedan fuera del cuadro. El video llena la pantalla de borde a borde.
-     Lo ideal a futuro es reexportar el video ya recortado (1280x577, o el 4K
-     recortado): con el archivo actual el zoom es 1.25x y se suaviza un poco.
-  2. hero-poster.jpg era un JPEG de 5 KB completamente negro. Es lo que se ve
-     cuando el navegador no arranca el video solo (modo ahorro en iPhone,
-     conexión lenta). Por eso a veces parecía que faltaba el video.
+No hay archivos nuevos ni se borra nada.
 
-QUÉ CAMBIÓ EN index.html (la web en español)
-  - Selector ES / EN en el menú de escritorio y en el del celular, con su CSS.
-  - Tres líneas hreflang y una og:locale:alternate para que Google sepa que
-    existe /en/.
-  - Se quitó el banner azul de disponibilidad limitada, con su HTML y su CSS.
-  - El ajuste del hero de arriba (escala del video).
-  - Mensaje de WhatsApp: ahora lleva la fecha y la hora del vuelo. El código
-    leía los campos "fecha-vuelo" y "horario-vuelo", que no existen en la
-    página; los reales son "calc-fecha" y "calc-hora".
-  Nada más. Textos, precios y calculadora quedan igual.
+QUE CAMBIA
+11 líneas en cada archivo. El dominio del sitio pasa de
+www.aerovisuales4k.com a aerovisuales4k.com (sin www), que es la
+dirección final a la que el sitio redirige:
 
-QUÉ CAMBIÓ EN LA VERSIÓN INGLESA (además de la traducción)
-  - El campo de impuesto dice "Tax ID (optional)" y no es obligatorio.
-  - El método de pago preseleccionado es tarjeta. Plin sigue en la lista.
-  - Nota al pie: "USD prices are list prices; the invoice is issued in soles at
-    the exchange rate of the day."
-  - Sin banner, con el hero corregido y con la fecha en el mensaje de WhatsApp.
+  1.  <link rel="canonical" ...>
+  2-4. <link rel="alternate" hreflang="es" / "en" / "x-default" ...>
+  5.  <meta property="og:url" ...>
+  6.  <meta property="og:image" ...>
+  7.  <meta name="twitter:url" ...>
+  8.  <meta name="twitter:image" ...>
+  9-11. Bloque JSON-LD para Google: "url", "image" y "logo"
 
-PRECIOS EN DÓLARES
-  Las tarjetas muestran el dólar primero con las cifras que ya publicas:
-  $120, $280 y $720, con el sol como referencia debajo. Los adicionales
-  (traslado por distrito, hora extra, fotos, IGV, urgencia) se convierten a
-  S/ 3.75, el mismo tipo de cambio que ya usan $120 y $280.
+Nada más se tocó: ni precios, ni textos, ni diseño, ni CSS, ni JavaScript.
+Los enlaces a Google Analytics, Instagram y TikTok quedaron igual.
 
-LO QUE TODAVÍA NO HAY
-  Pago con tarjeta. El botón sigue cerrando por WhatsApp, igual que en español.
+COMO SUBIRLO
+1. En GitHub, abrir index.html -> botón del lápiz (Edit) -> seleccionar todo
+   el contenido, borrarlo, pegar el contenido del archivo nuevo -> Commit.
+2. Repetir con en/index.html.
+Esperar 1 o 2 minutos a que GitHub Pages publique y recargar con Ctrl+F5.
+
+COMO COMPROBAR QUE QUEDO BIEN
+Abrir https://aerovisuales4k.com/ y con clic derecho > "Ver código fuente".
+Buscar la palabra canonical: debe decir https://aerovisuales4k.com/ sin www.
+Lo mismo en https://aerovisuales4k.com/en/
