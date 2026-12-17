@@ -1251,7 +1251,7 @@ body {
 .calc-pkg-btn{font-family:var(--fm);font-size:12px;letter-spacing:.07em;padding:10px 6px;border-radius:8px;border:.5px solid var(--border);background:var(--light);color:var(--mid);cursor:pointer;transition:all .18s;text-align:center;box-sizing:border-box;min-width:0;overflow:hidden}
 .calc-pkg-btn:hover{border-color:rgba(26,26,24,.25);color:var(--carbon)}
 .calc-pkg-btn.active{background:var(--carbon);color:var(--sand);border-color:var(--carbon)}
-.calc-pkg-btn .cpb-name{font-size:11px;font-weight:500;margin-bottom:2px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.calc-pkg-btn .cpb-name{font-size:10px;font-weight:500;margin-bottom:4px;display:block;line-height:1.2;min-height:2.4em;letter-spacing:.02em;white-space:normal;overflow:visible;text-overflow:clip;word-break:break-word}
 .calc-pkg-btn .cpb-price{font-family:var(--fd);font-size:16px;display:block;line-height:1}
 .calc-pkg-btn.active .cpb-price{color:var(--sand)}
 .calc-pkg-btn .cpb-price.muted{color:#5a5a56}
@@ -2368,7 +2368,7 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
         <li><span class="pkg-inc">✓</span>Traslado Lima incluido</li>
       </ul>
       <div class="pkg-ideal">Ideal para: inmobiliarias, campañas publicitarias y lanzamientos de proyecto.</div>
-      <a href="#calculadora" class="pkg-btn" onclick="selectPkgFromCard(2);return false;">Elegir Producción Inmobiliaria <span style="font-size:10px;opacity:0.7;">↓ Ver precio exacto</span></a>
+      <a href="#calculadora" class="pkg-btn" onclick="selectPkgFromCard(2);return false;">Elegir Producción Inmobiliaria</a>
     </div>
   </div>
   <p class="pkg-note reveal">* Traslado fuera Lima Centro: desde S/ 40 adicionales (en Producción Inmobiliaria, traslado incluido en todo Lima) · Revisión extra (Aerial Ready): S/ 80 c/u · Reprogramación por clima: sin penalidad · Anticipo: 50% para confirmar · Validez: 7 días</p>
@@ -3056,16 +3056,16 @@ const SECTORS = ['Todos','Inmobiliaria','Retail','Eventos','Corporativo','Public
 const SECTOR_RECS = {
   'Todos':      'Selecciona un sector para ver la recomendación específica para tu industria.',
   'Inmobiliaria':'Para inmobiliarias que venden departamentos o lotes: <strong>Aerial Ready</strong> es el estándar. El cliente necesita ver el entorno — edición + color listos para publicar en redes y web.',
-  'Retail':     'Aperturas y eventos de centro comercial: <strong>Aerial Ready</strong> o <strong>Producción Inmobiliaria</strong> según el presupuesto del evento. Si hay patrocinadores, considera la licencia de publicidad pagada (+S/ 200).',
+  'Retail':     'Aperturas y eventos de centro comercial: <strong>Aerial Ready</strong> cubre la mayoría de casos y queda listo para publicar. Si el evento necesita filmmaker en tierra y los tres formatos, está la producción completa (S/ 2,500). Si hay patrocinadores, considera la licencia de publicidad pagada (+S/ 200).',
   'Eventos':    'Para eventos deportivos, sociales o convenciones: <strong>Aerial Ready</strong> incluye el clip listo para el día siguiente. Si el evento tiene sponsors, agrega la licencia de publicidad.',
-  'Corporativo':'Video institucional para universidades, clínicas o constructoras: <strong>Producción Inmobiliaria</strong> si quieren un producto editorial terminado. <strong>Aerial Ready</strong> si tienen equipo de post.',
+  'Corporativo':'Video institucional para universidades, clínicas o constructoras: <strong>Aerial Ready</strong> si tienen equipo de post. Si quieren un producto editorial terminado con filmmaker en tierra y tres formatos, está la producción completa (S/ 2,500).',
   'Publicidad': 'Para agencias y productoras: <strong>Raw Air</strong> si tienen colorista propio. <strong>Aerial Ready</strong> si necesitan entrega rápida. Agrega licencia de publicidad pagada si el material va a ads.',
 };
 const CASES = [
   {num:'01',sector:'INMOBILIARIA',client:'V&V Inmobiliaria',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'37 videos de venta de departamentos en Lima desde 2019. El cliente recibe el material listo para publicar en portal inmobiliario y redes el mismo día.',outcome:'Relación sostenida de 6 años · cliente más fiel del portafolio'},
   {num:'02',sector:'RETAIL · GRUPO PARQUE ARAUCO',client:'Larcomar',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'Cobertura aérea de eventos y campañas para el centro comercial de Miraflores. 8 videos de eventos de temporada para redes del cliente.',outcome:'8 videos producidos · recontratados para cada temporada'},
   {num:'03',sector:'EVENTOS DEPORTIVOS',client:'Maratón Asia / Toyota',pkg:0,pkgName:'Raw Air',pkgColor:'#4578C0',detail:'Grabación aérea del recorrido de la maratón desde Lima hasta Asia, Cañete. Material RAW para la producción de ACME Studio.',outcome:'Producción integrada con equipo de agencia · flujo rápido'},
-  {num:'04',sector:'OIL & GAS',client:'Hunt Oil Company of Perú',pkg:2,pkgName:'Producción Inmobiliaria',pkgColor:'#7B5E3A',detail:'Campaña corporativa institucional para Hunt Oil. Producción completa con brief estratégico, edición y colorización para web y comunicaciones internas.',outcome:'Producción completa en 5 días · aprobación en primera revisión'},
+  {num:'04',sector:'OIL & GAS',client:'Hunt Oil Company of Perú',pkg:2,pkgName:'Producción completa',pkgColor:'#7B5E3A',detail:'Campaña corporativa institucional para Hunt Oil. Producción completa con brief estratégico, edición y colorización para web y comunicaciones internas.',outcome:'Producción completa en 5 días · aprobación en primera revisión'},
   {num:'05',sector:'EDUCACIÓN',client:'Universidad César Vallejo',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'Spot de promoción institucional con perspectiva aérea de las instalaciones del campus. Entrega en 48h con versión horizontal y vertical.',outcome:'Entrega en plazo · versión redes y web incluidas'},
   {num:'06',sector:'CONSTRUCCIÓN',client:'TNC Contratistas (Wong)',pkg:0,pkgName:'Raw Air',pkgColor:'#4578C0',detail:'Documentación fotográfica aérea del avance de obra al 90% del proyecto Wong Chacarilla. Material RAW para el informe del cliente final.',outcome:'Documentación de obra · entregada en 24h'},
 ];
@@ -3101,7 +3101,7 @@ const QUIZ_STEPS = [
 ];
 const QUIZ_LOGIC = (answers) => {
   const [tipo, post, tiempo] = answers;
-  if(post==='full') return {pkg:2, reason:'Tu proyecto necesita un producto editorial terminado: brief estratégico, música, motion graphics y revisiones ilimitadas. Producción Inmobiliaria es la opción correcta.'};
+  if(post==='full') return {pkg:2, reason:'Tu proyecto necesita un producto editorial terminado: brief estratégico, música, motion graphics y 2 revisiones sin costo. Producción Inmobiliaria es la opción correcta.'};
   if(post==='tiene_post' && tiempo!=='urgente') return {pkg:0, reason:'Como tienes equipo de post, Raw Air te da el material RAW en D-Log en 24h y tu equipo hace el resto. Es la opción más eficiente para tu flujo.'};
   if(tipo==='publicidad') return {pkg:1, reason:'Para campañas publicitarias, Aerial Ready incluye edición, colorización y las versiones horizontal y vertical listas para subir a redes y entregar al cliente.'};
   if(tiempo==='urgente') return {pkg:0, reason:'Si necesitas el material en menos de 12 horas, Raw Air te lo entrega sin pasar por post. Agrega el add-on de Urgencia (+S/ 150) para garantizar la prioridad.'};
