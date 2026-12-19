@@ -909,29 +909,6 @@ body {
   letter-spacing: 0.04em;
 }
 
-/* ═══ SECTOR SECTION ═══ */
-.sector-section {
-  background: var(--warm);
-  border-top: 0.5px solid var(--border);
-  border-bottom: 0.5px solid var(--border);
-  padding: 6rem 0;
-}
-.sector-inner {
-  max-width: 1200px; margin: 0 auto;
-  padding: 0 2.5rem;
-}
-.sector-rec-box {
-  background: white;
-  border: 0.5px solid var(--border);
-  border-radius: 14px;
-  padding: 1.25rem 1.5rem;
-  font-size: 14px;
-  color: var(--mid);
-  line-height: 1.75;
-  min-height: 56px;
-  margin-top: 0.5rem;
-  max-width: 640px;
-}
 
 /* ═══ CTA ═══ */
 .cta-section {
@@ -1281,10 +1258,6 @@ body {
 .at-thumb{width:16px;height:16px;border-radius:50%;background:white;position:absolute;top:2px;left:2px;transition:transform .2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .addon-toggle.active .at-thumb{transform:translateX(16px)}
 
-/* sector filter */
-.sector-filter{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.5rem}
-.sf-btn{font-family:var(--fm);font-size:12px;letter-spacing:.06em;padding:5px 12px;border-radius:20px;border:.5px solid var(--border);background:white;color:var(--mid);cursor:pointer;transition:all .15s}
-.sf-btn:hover{border-color:rgba(26,26,24,.25);color:var(--carbon)}
 .sf-btn.active{background:var(--carbon);color:var(--sand);border-color:var(--carbon)}
 
 /* price display */
@@ -1418,7 +1391,6 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
     background-size:40px 100%,40px 100%,14px 100%,14px 100%;
     background-attachment:local,local,scroll,scroll;
   }
-  .cmp-table{min-width:600px}
   .th-feature,.td-feature{
     width:140px !important;min-width:140px;
     padding:1rem .75rem !important;
@@ -1426,13 +1398,9 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
   }
   .pkg-th-name{font-size:18px}
   .pkg-th-price{font-size:12px}
-  .td-feature .feat-sub{font-size:11px;line-height:1.2}
-  .td-val{padding:.75rem .5rem;min-width:130px}
-  .val-text{font-size:11px}
   .check{width:16px;height:16px}
 }
 @media(max-width:600px){
-  .quiz-options{grid-template-columns:1fr 1fr}
   .cases-grid{grid-template-columns:1fr}
   footer{padding:1.5rem}
 }
@@ -2402,9 +2370,9 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
       <a href="#calculadora" class="pkg-btn" onclick="selectPkgFromCard(2);return false;">Choose Real Estate Production</a>
     </div>
   </div>
-  <p class="pkg-note reveal">* Travel outside Central Lima: from S/ 40 extra (in Real Estate Production, travel is included across Lima) · Extra revision (Aerial Ready): S/ 80 each · Weather rescheduling: no penalty · Quote valid: 7 days</p>
-    <p class="pkg-note reveal">USD prices include 18% IGV (tax included, no add-on at checkout). The invoice is issued in soles at the exchange rate of the day.</p>
-    <p class="pkg-note reveal">Covering a corporate event? See the <a href="/en/corporativo/" style="color:var(--blue);font-weight:600">corporate photo and video packages</a>, from S/ 450.</p>
+  <p class="pkg-note reveal">* Travel outside Central Lima: extra by district (in Real Estate Production, travel is included across Lima) · Extra revision (Aerial Ready): on request · Weather rescheduling: no penalty · Quote valid: 7 days</p>
+    <p class="pkg-note reveal">USD prices include 18% IGV: tax is already inside the price, nothing is added at checkout.</p>
+    <p class="pkg-note reveal">Covering a corporate event? See the <a href="/en/corporativo/" style="color:var(--blue);font-weight:600">corporate photo and video packages</a>.</p>
 </section>
 
 
@@ -2428,7 +2396,7 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
         <!-- ── DURACIÓN DEL VUELO ── -->
         <span class="calc-label" style="margin-bottom:.6rem">FLIGHT DURATION</span>
         <div class="dur-toggle" id="dur-toggle"></div>
-        <div class="fecha-nota" id="dur-msg" style="margin-bottom:1.5rem">📌 1 hour included in every package · Extra hour: +$93 (S/ 350)</div>
+        <div class="fecha-nota" id="dur-msg" style="margin-bottom:1.5rem">📌 1 hour included in every package · Extra hour: +$93</div>
 
         <span class="calc-label" role="group" aria-label="Add-ons">ADD-ONS</span>
         <div class="addon-toggle-list" id="addon-toggle-list"></div>
@@ -2545,20 +2513,20 @@ footer{background:var(--carbon);border-top:.5px solid rgba(225,225,220,.08);padd
                 <option value="16:00">16:00 – 17:00</option>
                 <option value="17:00">17:00 – 18:00</option>
               </optgroup>
-              <optgroup label="🌙 Outside business hours (+S/ 100)">
-                <option value="18:00 [+S/100]">18:00 – 19:00 · +$26.67</option>
-                <option value="19:00 [+S/100]">19:00 – 20:00 · +$26.67</option>
-                <option value="20:00 [+S/100]">20:00 – 21:00 · +$26.67</option>
-                <option value="21:00 [+S/100]">21:00 – 22:00 · +$26.67</option>
-                <option value="22:00 [+S/100]">22:00 – 23:00 · +$26.67</option>
-                <option value="23:00 [+S/100]">23:00 – 00:00 · +$26.67</option>
-                <option value="00:00 [+S/100]">00:00 – 01:00 · +$26.67</option>
-                <option value="01:00 [+S/100]">01:00 – 02:00 · +$26.67</option>
-                <option value="02:00 [+S/100]">02:00 – 03:00 · +$26.67</option>
-                <option value="03:00 [+S/100]">03:00 – 04:00 · +$26.67</option>
-                <option value="04:00 [+S/100]">04:00 – 05:00 · +$26.67</option>
-                <option value="05:00 [+S/100]">05:00 – 06:00 · +$26.67</option>
-                <option value="06:00 [+S/100]">06:00 – 07:00 · +$26.67</option>
+              <optgroup label="🌙 Outside business hours">
+                <option value="18:00 [+SURCHARGE]">18:00 – 19:00 · +$26.67</option>
+                <option value="19:00 [+SURCHARGE]">19:00 – 20:00 · +$26.67</option>
+                <option value="20:00 [+SURCHARGE]">20:00 – 21:00 · +$26.67</option>
+                <option value="21:00 [+SURCHARGE]">21:00 – 22:00 · +$26.67</option>
+                <option value="22:00 [+SURCHARGE]">22:00 – 23:00 · +$26.67</option>
+                <option value="23:00 [+SURCHARGE]">23:00 – 00:00 · +$26.67</option>
+                <option value="00:00 [+SURCHARGE]">00:00 – 01:00 · +$26.67</option>
+                <option value="01:00 [+SURCHARGE]">01:00 – 02:00 · +$26.67</option>
+                <option value="02:00 [+SURCHARGE]">02:00 – 03:00 · +$26.67</option>
+                <option value="03:00 [+SURCHARGE]">03:00 – 04:00 · +$26.67</option>
+                <option value="04:00 [+SURCHARGE]">04:00 – 05:00 · +$26.67</option>
+                <option value="05:00 [+SURCHARGE]">05:00 – 06:00 · +$26.67</option>
+                <option value="06:00 [+SURCHARGE]">06:00 – 07:00 · +$26.67</option>
               </optgroup>
             </select>
           </div>
@@ -3034,18 +3002,18 @@ const ADDONS = [
 // ── PHOTO PACKAGES ──
 const FOTO_CANTIDADES = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
 const FOTO_TIPOS = [
-  { id: 'raw',       label: 'RAW only',        precioUnitario: 20, desc: 'Unedited RAW files · S/ 20 per photo' },
-  { id: 'raw_edit',  label: 'RAW + edited',    precioUnitario: 30, desc: 'RAW + edited version · S/ 30 per photo' },
-  { id: 'panorama',  label: 'Panoramas',       precioFijo: 100,    desc: '180°/360° capture + stitching + editing · S/ 100 each' },
+  { id: 'raw',       label: 'RAW only',        precioUnitario: 20, desc: 'Unedited RAW files' },
+  { id: 'raw_edit',  label: 'RAW + edited',    precioUnitario: 30, desc: 'RAW + edited version' },
+  { id: 'panorama',  label: 'Panoramas',       precioFijo: 100,    desc: '180°/360° capture + stitching + editing' },
 ];
 let fotoActiva = false;
 let fotoCantidad = 10;
 let fotoTipo = 'raw';
 
 // ── FLIGHT DURATION HOURS ──
-const HORA_EXTRA_PRECIO = 350; // price per extra hour, in soles
-// Package prices are fixed USD list prices. Everything else is priced in soles and
-// converted at USD_RATE for display, so the soles total stays exact.
+const HORA_EXTRA_PRECIO = 350; // price per extra hour, in the local list currency
+// Package prices are fixed USD list prices. Everything else is priced in the local
+// currency and converted at USD_RATE for display, so the local total stays exact.
 const USD_RATE = 3.75;
 function money(x){
   const n = Math.round(x*100)/100;
@@ -3053,52 +3021,6 @@ function money(x){
 }
 function usd(v){ return money(v/USD_RATE); }
 let horasVuelo = 1; // 1 hora base (incluida en paquete)
-const TABLE_ROWS = [
-  {group:'Vuelo', rows:[
-    {label:'Equipo',      sub:'',            vals:['DJI Mavic 2 Pro','DJI Mavic 2 Pro','DJI Mavic 2 Pro'],                 types:['text','text','text']},
-    {label:'Resolución',  sub:'',            vals:['4K · 10 bits','4K · 10 bits','4K · 10 bits'],                         types:['text','text','text']},
-    {label:'Perfil color',sub:'para edición', vals:['D-Log','D-Log','D-Log'],                                              types:['text','text','text']},
-    {label:'DGAC',        sub:'pilotos certificados',vals:[true,true,true],                                                  types:['bool','bool','bool']},
-    {label:'Permiso de vuelo',sub:'gestión incluida', vals:[true,true,true],                                               types:['bool','bool','bool']},
-  ]},
-  {group:'Entregables', rows:[
-    {label:'Material RAW', sub:'sin comprimir',  vals:[true,true,true],                                                    types:['bool','bool','bool']},
-    {label:'Edición',      sub:'',               vals:[false,true,true],                                                   types:['bool','bool','bool']},
-    {label:'Colorización', sub:'',               vals:[false,true,true],                                                   types:['bool','bool','bool']},
-    {label:'Versión horizontal', sub:'16:9',     vals:[false,true,true],                                                   types:['bool','bool','bool']},
-    {label:'Formato cuadrado',   sub:'1:1',       vals:[false,false,true],                                                  types:['bool','bool','bool']},
-    {label:'Formato vertical',   sub:'9:16',      vals:[false,false,true],                                                  types:['bool','bool','bool']},
-    {label:'Filmmaker en tierra',sub:'operador de cámara', vals:[false,false,true],                                        types:['bool','bool','bool']},
-    {label:'Música',       sub:'',               vals:[false,false,true],                                                  types:['bool','bool','bool']},
-    {label:'Motion graphics',sub:'',             vals:[false,false,true],                                                  types:['bool','bool','bool']},
-    {label:'Revisiones',   sub:'',               vals:['—','1 revisión','2 revisiones'],                                  types:['text','text','text-best']},
-  ]},
-  {group:'Plazos y proceso', rows:[
-    {label:'Entrega',      sub:'',            vals:['24 horas','48 horas','5 días hábiles'],                               types:['text-best','text','text']},
-    {label:'Brief previo', sub:'',            vals:['Básico','Estándar','Estratégico incluido'],                           types:['text','text','text-best']},
-    {label:'Validez propuesta',sub:'',        vals:['7 días','7 días','7 días'],                                           types:['text','text','text']},
-  ]},
-  {group:'Precio y condiciones', rows:[
-    {label:'Precio base',  sub:'IGV incluido', vals:['S/ 531','S/ 1,239','S/ 2,950'],                                  types:['text','text','text']},
-    {label:'Clima',        sub:'sin penalidad', vals:[true,true,true],                                                    types:['bool','bool','bool']},
-    {label:'Contrato',     sub:'incluido',     vals:[true,true,true],                                                     types:['bool','bool','bool']},
-    {label:'RUC activo',   sub:'recibo honorarios', vals:[true,true,true],                                                types:['bool','bool','bool']},
-  ]},
-  {group:'Licencia (D.L. 822)', rows:[
-    {label:'Redes orgánicas', sub:'',          vals:[true,true,true],                                                     types:['bool','bool','bool']},
-    {label:'Web corporativa', sub:'',          vals:[false,true,true],                                                    types:['bool','bool','bool']},
-    {label:'Publicidad pagada',sub:'ads/TV',   vals:[false,false,true],                                                   types:['bool','bool','bool']},
-  ]},
-];
-const SECTORS = ['Todos','Inmobiliaria','Retail','Eventos','Corporativo','Publicidad'];
-const SECTOR_RECS = {
-  'Todos':      'Selecciona un sector para ver la recomendación específica para tu industria.',
-  'Inmobiliaria':'Para inmobiliarias que venden departamentos o lotes: <strong>Aerial Ready</strong> es el estándar. El cliente necesita ver el entorno — edición + color listos para publicar en redes y web.',
-  'Retail':     'Aperturas y eventos de centro comercial: <strong>Aerial Ready</strong> cubre la mayoría de casos y queda listo para publicar. Si el evento necesita filmmaker en tierra y los tres formatos, está la producción completa (S/ 2,950). Si hay patrocinadores, considera la licencia de publicidad pagada (+S/ 200).',
-  'Eventos':    'Para eventos deportivos, sociales o convenciones: <strong>Aerial Ready</strong> incluye el clip listo para el día siguiente. Si el evento tiene sponsors, agrega la licencia de publicidad.',
-  'Corporativo':'Video institucional para universidades, clínicas o constructoras: <strong>Aerial Ready</strong> si tienen equipo de post. Si quieren un producto editorial terminado con filmmaker en tierra y tres formatos, está la producción completa (S/ 2,950).',
-  'Publicidad': 'Para agencias y productoras: <strong>Raw Air</strong> si tienen colorista propio. <strong>Aerial Ready</strong> si necesitan entrega rápida. Agrega licencia de publicidad pagada si el material va a ads.',
-};
 const CASES = [
   {num:'01',sector:'INMOBILIARIA',client:'V&V Inmobiliaria',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'37 videos de venta de departamentos en Lima desde 2019. El cliente recibe el material listo para publicar en portal inmobiliario y redes el mismo día.',outcome:'Relación sostenida de 6 años · cliente más fiel del portafolio'},
   {num:'02',sector:'RETAIL · GRUPO PARQUE ARAUCO',client:'Larcomar',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'Cobertura aérea de eventos y campañas para el centro comercial de Miraflores. 8 videos de eventos de temporada para redes del cliente.',outcome:'8 videos producidos · recontratados para cada temporada'},
@@ -3107,162 +3029,11 @@ const CASES = [
   {num:'05',sector:'EDUCACIÓN',client:'Universidad César Vallejo',pkg:1,pkgName:'Aerial Ready',pkgColor:'#1A1A18',detail:'Spot de promoción institucional con perspectiva aérea de las instalaciones del campus. Entrega en 48h con versión horizontal y vertical.',outcome:'Entrega en plazo · versión redes y web incluidas'},
   {num:'06',sector:'CONSTRUCCIÓN',client:'TNC Contratistas (Wong)',pkg:0,pkgName:'Raw Air',pkgColor:'#4578C0',detail:'Documentación fotográfica aérea del avance de obra al 90% del proyecto Wong Chacarilla. Material RAW para el informe del cliente final.',outcome:'Documentación de obra · entregada en 24h'},
 ];
-const QUIZ_STEPS = [
-  {
-    q:'¿Qué tipo de proyecto necesitas filmar?',
-    opts:[
-      {icon:'🏢',label:'Inmobiliario',sub:'Departamentos, lotes, obra',val:'inmobiliaria'},
-      {icon:'🏬',label:'Apertura / evento',sub:'Centro comercial, inauguración',val:'evento'},
-      {icon:'🎬',label:'Publicidad / campaña',sub:'Spot, agencia, ads',val:'publicidad'},
-      {icon:'🏛️',label:'Corporativo',sub:'Institucional, industria',val:'corporativo'},
-      {icon:'🏃',label:'Evento deportivo',sub:'Maratón, competencia',val:'deportivo'},
-      {icon:'💒',label:'Boda / social',sub:'Evento privado',val:'social'},
-    ]
-  },
-  {
-    q:'¿Tienes equipo de post-producción propio?',
-    opts:[
-      {icon:'▸',label:'Sí, tenemos editor y colorista',sub:'Recibimos el RAW y lo procesamos',val:'tiene_post'},
-      {icon:'⚡',label:'No, necesitamos material listo',sub:'Queremos recibir el video terminado',val:'sin_post'},
-      {icon:'🎯',label:'Necesitamos producción completa',sub:'Brief, música, motion graphics',val:'full'},
-    ]
-  },
-  {
-    q:'¿En cuánto tiempo necesitas el material?',
-    opts:[
-      {icon:'🚀',label:'Mismo día / urgente',sub:'Menos de 12 horas',val:'urgente'},
-      {icon:'📅',label:'24 horas',sub:'Al día siguiente',val:'24h'},
-      {icon:'📬',label:'48–72 horas',sub:'Dos o tres días',val:'48h'},
-      {icon:'🗓️',label:'Sin urgencia',sub:'Una semana está bien',val:'relajado'},
-    ]
-  },
-];
-const QUIZ_LOGIC = (answers) => {
-  const [tipo, post, tiempo] = answers;
-  if(post==='full') return {pkg:2, reason:'Tu proyecto necesita un producto editorial terminado: brief estratégico, música, motion graphics y 2 revisiones sin costo. Producción Inmobiliaria es la opción correcta.'};
-  if(post==='tiene_post' && tiempo!=='urgente') return {pkg:0, reason:'Como tienes equipo de post, Raw Air te da el material RAW en D-Log en 24h y tu equipo hace el resto. Es la opción más eficiente para tu flujo.'};
-  if(tipo==='publicidad') return {pkg:1, reason:'Para campañas publicitarias, Aerial Ready incluye edición, colorización y las versiones horizontal y vertical listas para subir a redes y entregar al cliente.'};
-  if(tiempo==='urgente') return {pkg:0, reason:'Si necesitas el material en menos de 12 horas, Raw Air te lo entrega sin pasar por post. Agrega el add-on de Urgencia (+S/ 150) para garantizar la prioridad.'};
-  return {pkg:1, reason:'Aerial Ready es el estándar más popular: edición completa, color grade profesional, versión horizontal + vertical, listo para publicar en 48h. Aplica para casi todos los sectores.'};
-};
-/* ══════════════════════════════
-   QUIZ
-══════════════════════════════ */
-let quizStep = 0;
-let quizAnswers = [];
-let quizSelectedOpt = null;
-
-function renderQuiz(){
-  const content = document.getElementById('quiz-content');
-  if(quizStep >= QUIZ_STEPS.length){
-    renderQuizResult(content); return;
-  }
-  const step = QUIZ_STEPS[quizStep];
-  content.innerHTML = `
-    <div class="quiz-question">${step.q}</div>
-    <div class="quiz-options">
-      ${step.opts.map((o,i)=>`
-        <div class="quiz-option" id="qopt-${i}" onclick="selectQuizOpt(${i},'${o.val}')">
-          <span class="qo-icon">${o.icon}</span>
-          <div class="qo-label">${o.label}</div>
-          <div class="qo-sub">${o.sub}</div>
-        </div>`).join('')}
-    </div>
-    <div class="quiz-nav">
-      <div style="display:flex;align-items:center;gap:12px">
-        ${quizStep>0?`<button class="btn-quiz-back" onclick="quizBack()">← Atrás</button>`:''}
-        <div class="quiz-progress">
-          ${QUIZ_STEPS.map((_,i)=>`<div class="qp-dot ${i<quizStep?'done':i===quizStep?'active':''}"></div>`).join('')}
-        </div>
-      </div>
-      <button class="btn-quiz-next" id="btn-qnext" disabled onclick="quizNext()">Siguiente →</button>
-    </div>`;
-  quizSelectedOpt = null;
-}
-
-function selectQuizOpt(i, val){
-  quizSelectedOpt = val;
-  document.querySelectorAll('.quiz-option').forEach((el,j)=>el.classList.toggle('selected', j===i));
-  document.getElementById('btn-qnext').disabled = false;
-}
-
-function quizNext(){
-  if(!quizSelectedOpt) return;
-  quizAnswers[quizStep] = quizSelectedOpt;
-  quizStep++;
-  renderQuiz();
-}
-function quizBack(){
-  quizStep--;
-  quizAnswers.splice(quizStep);
-  renderQuiz();
-}
-
-function renderQuizResult(content){
-  const rec = QUIZ_LOGIC(quizAnswers);
-  const pkg = PKGS[rec.pkg];
-  content.innerHTML = `
-    <div class="quiz-result" style="display:block">
-      <div class="qr-rec">
-        <div style="flex:1">
-          <div class="qr-badge">RECOMENDADO PARA TU PROYECTO</div>
-          <div class="qr-pkg-name">${pkg.name}</div>
-          <div class="qr-pkg-price">S/ ${pkg.price.toLocaleString()} · Entrega en ${pkg.delivery}</div>
-          <div class="qr-reason">${rec.reason}</div>
-          <div class="qr-actions">
-            <button class="btn-qr-cta" onclick="applyQuizPkg(${rec.pkg})">Aplicar este paquete →</button>
-            <button class="btn-qr-reset" onclick="quizReset()">Reiniciar cuestionario</button>
-          </div>
-        </div>
-        <div style="text-align:right;flex-shrink:0">
-          <div style="font-family:var(--fd);font-size:64px;color:rgba(225,225,220,.06);line-height:1;letter-spacing:-.04em">${rec.pkg===0?'01':rec.pkg===1?'02':'03'}</div>
-        </div>
-      </div>
-    </div>`;
-}
-
-function quizReset(){quizStep=0;quizAnswers=[];renderQuiz()}
-
-function applyQuizPkg(pkgId){
-  setCalcPkg(pkgId);
-  document.querySelector('#calculadora')?.scrollIntoView({behavior:'smooth',block:'start'});
-}
-
-/* ══════════════════════════════
-   COMPARISON TABLE
-══════════════════════════════ */
-function renderTable(){
-  const tbody = document.getElementById('cmp-tbody');
-  tbody.innerHTML = TABLE_ROWS.map(group=>{
-    const groupRow = `<tr class="row-group-header"><td colspan="4"><span class="row-group-label">${group.group.toUpperCase()}</span></td></tr>`;
-    const dataRows = group.rows.map(row=>`
-      <tr>
-        <td class="td-feature">
-          ${row.label}
-          ${row.sub?`<div class="feat-sub">${row.sub}</div>`:''}
-        </td>
-        ${row.vals.map((v,i)=>{
-          const t = row.types[i];
-          const feat = i===1;
-          let cell = '';
-          if(t==='bool') cell = v
-            ? `<div class="check check-yes"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="${feat?'#8ec45d':'#3B6D11'}" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>`
-            : `<div class="check check-no"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="${feat?'rgba(225,225,220,.25)':'rgba(26,26,24,.25)'}" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>`;
-          else if(t==='text-best') cell = `<span class="val-text">${v}</span><span class="best-badge">mejor</span>`;
-          else cell = `<span class="val-text ${v==='—'?'muted':''}">${v}</span>`;
-          return `<td class="td-val ${feat?'featured':''}">${cell}</td>`;
-        }).join('')}
-      </tr>`).join('');
-    return groupRow + dataRows;
-  }).join('');
-}
-
 /* ══════════════════════════════
    CALCULATOR
 ══════════════════════════════ */
 let calcPkg = 1;
 let activeAddons = new Set();
-let activeSector = 'Todos';
 
 /* ── DURATION RENDER ── */
 function renderDurToggle(){
@@ -3278,7 +3049,7 @@ function setHoras(h){
   renderDurToggle();
   const msg=document.getElementById('dur-msg');
   if(msg){
-    if(h===1) msg.textContent='📌 1 hour included in every package · Extra hour: +$93 (S/ 350)';
+    if(h===1) msg.textContent='📌 1 hour included in every package · Extra hour: +$93';
     else msg.textContent=`▸ ${h} hours of flight · ${h-1} extra hour${h-1>1?'s':''} · +${usd((h-1)*HORA_EXTRA_PRECIO)} (S/ ${((h-1)*HORA_EXTRA_PRECIO).toLocaleString('en-US')})`;
   }
   updatePriceDisplay();
@@ -3361,18 +3132,8 @@ function renderAddonToggles(){
     </div>`).join('');
 }
 
-function renderSectorFilter(){
-  const sf = document.getElementById('sector-filter');
-  const sr = document.getElementById('sector-rec');
-  if(!sf || !sr) return;
-  sf.innerHTML = SECTORS.map(s=>`
-    <button class="sf-btn ${s===activeSector?'active':''}" onclick="setSector('${s}')">${s}</button>`).join('');
-  sr.innerHTML = SECTOR_RECS[activeSector];
-}
-
 function setCalcPkg(id){calcPkg=id;renderCalcPkgToggle();updatePriceDisplay()}
 function toggleAddon(id){activeAddons.has(id)?activeAddons.delete(id):activeAddons.add(id);renderAddonToggles();updatePriceDisplay()}
-function setSector(s){activeSector=s;if(document.getElementById('sector-filter')) renderSectorFilter();}
 
 function onComprobanteChange(){
   const esFactura = document.querySelector('input[name="tipo_doc"]:checked')?.value === 'factura';
@@ -3401,7 +3162,7 @@ function onHorarioChange(){
 
 function getHorarioSurcharge(){
   const val = document.getElementById('calc-hora')?.value || '';
-  return val.includes('+S/100') ? 100 : 0;
+  return val.includes('+SURCHARGE') ? 100 : 0;
 }
 
 function getSameDaySurcharge(){
@@ -3430,7 +3191,7 @@ function updatePriceDisplay(){
   const sameDaySurcharge = getSameDaySurcharge();
 
   // 3. Totals. The package price is a fixed USD list price; everything else is
-  //    priced in soles and converted at USD_RATE, so the soles figure stays exact.
+  //    priced in the local currency and converted at USD_RATE for display.
   const horasExtra = (horasVuelo - 1) * HORA_EXTRA_PRECIO;
   const fotoTotal = calcFotoPrice();
   const extrasPen = addonsTotal + transporteTotal + horarioSurcharge + sameDaySurcharge + horasExtra + fotoTotal;
@@ -3629,12 +3390,9 @@ sections.forEach(s => {
 ══════════════════════════════ */
 // Use requestIdleCallback to defer heavy below-fold JS and reduce TBT
 const _runComparador = () => {
-  if(document.getElementById('quiz-content')) renderQuiz();
-  if(document.getElementById('cmp-tbody'))    renderTable();
   if(document.getElementById('dur-toggle')) renderDurToggle();
   if(document.getElementById('calc-pkg-toggle')) renderCalcPkgToggle();
   if(document.getElementById('addon-toggle-list')) renderAddonToggles();
-  if(document.getElementById('sector-filter')) renderSectorFilter();
   if(document.getElementById('price-display')) updatePriceDisplay();
   if(document.getElementById('cases-grid'))   renderCases();
   const dateInput = document.getElementById('fecha-vuelo');
